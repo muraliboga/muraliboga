@@ -1,16 +1,33 @@
-## Hi there 👋
+# Murali Boga
 
-<!--
-**muraliboga/muraliboga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Entrepreneur | Technology Leader | Digital Innovation
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about technology, innovation, and business strategy. I enjoy exploring emerging technologies, digital transformation, and solutions that create meaningful business value.
+
+---
+
+## About Me
+
+- Entrepreneur
+- Technology Leader
+- Based in New York, United States
+- Passionate about Digital Innovation
+- Interested in Artificial Intelligence, AI Healthcare and Emerging Technologies
+
+---
+
+## Areas of Interest
+
+- Digital Transformation
+- Artificial Intelligence
+- Business Strategy
+- Innovation
+- AI Healthcare & AI Technology 
+
+---
+
+---
+
+*"Innovation begins with curiosity and grows through continuous learning."*
